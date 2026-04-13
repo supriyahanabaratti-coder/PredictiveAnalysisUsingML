@@ -4,7 +4,7 @@
 
 *NAME*: SUPRIYA SUNIL HANABARATTI
 
-*INTERN ID*: 
+*INTERN ID*: CTIS7712
 
 *DOMAIN*: FRONT END DEVELOPEMENT
 
@@ -29,3 +29,7 @@ Model evaluation is performed using various metrics such as accuracy, confusion 
 Finally, the results of both models are compared to determine which algorithm performs better for the given dataset. Visualization techniques such as heatmaps are used to represent the confusion matrix, making it easier to interpret the results. The project demonstrates how machine learning can be used to extract meaningful insights from data and make accurate predictions.
 
 In conclusion, this project successfully implements predictive analysis using machine learning techniques. It highlights the importance of data preprocessing, feature selection, model training, and evaluation in building an effective predictive model. This project can be extended further by using more advanced algorithms, tuning model parameters, or applying it to different real-world datasets.
+
+#OUTPUT
+
+![Image](https://github.com/user-attachments/assets/48b97870-97fe-40ab-b24e-dada1ba5d0ab)
